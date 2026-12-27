@@ -1,8 +1,8 @@
 ---
 title: "Pkorian"
 source: "https://starwars.fandom.com/wiki/Pkorian"
-revision: 15901012
-archived: 2026-12-21
+revision: 15909962
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Wild Space sentient species"
@@ -44,7 +44,7 @@ According to one [Pkorian shepherd](<https://starwars.fandom.com/wiki/Unidentifi
 
 On the planet Pkori, Pkorians lived in clans across one large settlement on a single continent completely cut off from the technological advancements beyond their world. They were uninterested in owning [starships](<https://starwars.fandom.com/wiki/Starship>) or [[Droid|droids]] and were often baffled by them when they encountered visitors with such technology, referring to them as being *'from the stars'.[^Date-2]*
 
-Pkorians spoke a unique [language](<https://starwars.fandom.com/wiki/Pkorian_(language)>) known to [RA-7 protocol droids](<https://starwars.fandom.com/wiki/RA-7_protocol_droid>). Their [language](<https://starwars.fandom.com/wiki/Language>) featured clicking sounds and rolled r's, lending it a music like quality to the ears of Iskat Akaris.[^Inquisitor-1] Due to their isolated nature, this language was presumably not known to many in the wider galaxy.
+Pkorians spoke a unique [language](<https://starwars.fandom.com/wiki/Pkorian_(language)>) known to [RA-7 protocol droids](<https://starwars.fandom.com/wiki/RA-7_protocol_droid>). Their [language](<https://starwars.fandom.com/wiki/Language>) featured clicking sounds and rolled r's, lending it a music like quality to the ears of Iskat Akaris.[^Inquisitor-1]
 
 Members of the species lived simple lives and hand-made many of their tools and structures. Work was known to consist of simple activities such as farming animals like [[Cochukka|cochukka]] [[Sheep|sheep]], [[Bird|birds]] or red [[Ox (creature)|oxen]], cheesemaking, art, cooking, book-keeping and jewelry making. They were known to prepare and eat sheep's [cheese](<https://starwars.fandom.com/wiki/Cheese>), [seedcakes](<https://starwars.fandom.com/wiki/Seedcake>) and [umbikki stew](<https://starwars.fandom.com/wiki/Umbikki_stew>).[^Inquisitor-1]
 

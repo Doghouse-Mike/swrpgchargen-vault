@@ -54,6 +54,7 @@ tags:
 > **Sector:** [Cademimu sector](<https://starwars.fandom.com/wiki/Cademimu_sector>)  
 > **System:** [Ajara system](<https://starwars.fandom.com/wiki/Ajara_system>)  
 > **Orbits:** [[Ajara]]  
+> **Moons:** 2  
 
 > [!note] World
 > **Class:** Terrestrial  

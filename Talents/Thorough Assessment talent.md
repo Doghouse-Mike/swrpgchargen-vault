@@ -1,8 +1,8 @@
 ---
 title: "Thorough Assessment talent"
 source: "https://star-wars-rpg-ffg.fandom.com/wiki/Thorough_Assessment_talent"
-revision: 25583
-archived: 2026-11-23
+revision: 25722
+archived: 2026-12-27
 categories:
   - "[[Category - Commander]]"
   - "[[Category - Diplomat]]"
@@ -34,14 +34,15 @@ The following is a homebrew expansion of this talent from a community-produced h
 
 ### Improved
 
-Source: [^3]
+Source: [^3][^4]
 
 - **Activation:** Passive
 - **Ranked:** No
-- **Trees:** [[Analyst (reSpec)]]
+- **Trees:** [[Analyst (reSpec)]], [[Strategist (reSpec)]]
 
-When the character would distribute a [[Narrative Dice#Boost (Blue)|boost die]] from Thorough Assessment, they may choose to distribute a [[Narrative Dice#Success|success result]] instead. This still counts against the total number of [[Narrative Dice#Boost (Blue)|boost dice]] for distribution from Thorough Assessment.
+When the character would distribute \[a\] [[Narrative Dice#Boost (Blue)|boost]] \[die\] from Thorough Assessment, they may choose to distribute \[a\] [[Narrative Dice#Success|success]] \[result\] instead. This still counts against the total number of [[Narrative Dice#Boost (Blue)|boost]] \[dice\] for distribution from Thorough Assessment.
 
 [^1]: [[Category - Commander|Lead by Example]]: *A Sourcebook for Commanders* (Page 35)
 [^2]: [[Category - Diplomat|Desperate Allies]]: *A Sourcebook for Diplomats* (Page 34)
 [^3]: [[Category - ReSpecialized|The reSpecialized Project]]'s Analyst Folio
+[^4]: [[Category - ReSpecialized|The reSpecialized Project]]'s Strategist Folio

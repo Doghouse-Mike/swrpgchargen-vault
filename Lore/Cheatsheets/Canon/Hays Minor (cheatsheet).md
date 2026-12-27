@@ -12,7 +12,6 @@ terrain:
   - "Ice"
 exports:
   - "Crystalline ore"
-  - "Haysian smelt"
 affiliation:
   - "First Order"
 species_names:
@@ -25,7 +24,6 @@ ruler_names:
   - "First Order"
 trade_goods:
   - "Crystalline ore"
-  - "Haysian smelt"
 eras_covered: 0
 generated_by: "cheatsheets.py"
 tags:
@@ -49,7 +47,7 @@ tags:
 > **Affiliation:** [First Order](<https://starwars.fandom.com/wiki/First_Order>)  
 
 > [!tip] Trade & places
-> **Exports:** Crystalline ore, Haysian smelt  
+> **Exports:** Crystalline ore  
 > **Major cities:** [Orwan Port](<https://starwars.fandom.com/wiki/Orwan_Port>), [Sebris Alpha](<https://starwars.fandom.com/wiki/Sebris_Alpha>), [Sebris Beta](<https://starwars.fandom.com/wiki/Sebris_Beta>), [Sebris Gamma](<https://starwars.fandom.com/wiki/Sebris_Gamma>)  
 > **Points of interest:** [Planum Sebris](<https://starwars.fandom.com/wiki/Planum_Sebris>), [Regio Calder](<https://starwars.fandom.com/wiki/Regio_Calder>), [Tre-Sebris](<https://starwars.fandom.com/wiki/Tre-Sebris>)  
 

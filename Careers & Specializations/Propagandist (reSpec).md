@@ -1,8 +1,8 @@
 ---
 title: "Propagandist (reSpec)"
 source: "https://star-wars-rpg-ffg.fandom.com/wiki/Propagandist_(reSpec)"
-revision: 25585
-archived: 2026-11-23
+revision: 25745
+archived: 2026-12-27
 categories:
   - "[[Category - Diplomat]]"
   - "[[Category - Homebrew]]"
@@ -54,4 +54,4 @@ This is a homebrew article from a community-produced homebrew sourcebook!
 
 #### 25 XP
 
-[[Dedication talent|Dedication]], [[Embellishment talent#Supreme|Supreme Embellishment]], [[In The Know talent#Improved|Improved In The Know]], [[Martyrdom talent|Martyrdom]]
+[[Dedication talent|Dedication]], [[Embellishment talent#Supreme|Supreme Embellishment]], [[In The Know talent#Improved|Improved In The Know]], [[Don't Shoot the Messenger talent|Don't Shoot the Messenger]]

@@ -321,7 +321,7 @@ This section provides rules that allow GMs to use the *Star Wars* **Roleplaying 
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (60)
+## Pages in this category (67)
 
 - [[1.4 FD P-Tower Light Anti-Vehicle Battery]]
 - [[AA-70 Observation and Command Speeder]]
@@ -349,11 +349,13 @@ This section provides rules that allow GMs to use the *Star Wars* **Roleplaying 
 - [[Encouraging Words talent]]
 - [[Fac L-120 Modular Motor Pool]]
 - [[Figurehead]]
+- [[Figurehead (reSpec)]]
 - [[Flak Cannons]]
 - [[Golan Arms DF.11 Anti-Infantry Battery]]
 - [[HNG F-104 Modular Hangar]]
 - [[Holo-Tank]]
 - [[Instructor]]
+- [[Instructor (reSpec)]]
 - [[Ishi Tib]]
 - [[Lannik]]
 - [[LAVr QH-7 Chariot Command Speeder]]
@@ -369,8 +371,11 @@ This section provides rules that allow GMs to use the *Star Wars* **Roleplaying 
 - [[Researcher talent]]
 - [[Ribbon Rack]]
 - [[Rousing Oratory]]
+- [[Rousing Oratory (reSpec)]]
 - [[Squadron Leader]]
+- [[Squadron Leader (reSpec)]]
 - [[Strategist]]
+- [[Strategist (reSpec)]]
 - [[SU-42RS Flashblind Aerial Reconnaissance Airspeeder]]
 - [[Surveyor-class Reconnaissance Frigate]]
 - [[Symbol of Command]]
@@ -378,8 +383,10 @@ This section provides rules that allow GMs to use the *Star Wars* **Roleplaying 
 - [[TacNet Tactical Data Network]]
 - [[Tactical Command, Control, and Communications Suite]]
 - [[Tactician]]
+- [[Tactician (reSpec)]]
 - [[That's How It's Done talent]]
 - [[Theater Command and Control System]]
 - [[Thorough Assessment talent]]
 - [[Unmatched Authority]]
+- [[Unmatched Authority (reSpec)]]
 - [[Well Read talent]]

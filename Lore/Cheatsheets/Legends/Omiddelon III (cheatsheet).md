@@ -28,6 +28,7 @@ tags:
 > **Region:** [Mid Rim - Legends](<https://starwars.fandom.com/wiki/Mid_Rim/Legends>), [The Slice - Legends](<https://starwars.fandom.com/wiki/The_Slice/Legends>)  
 > **Sector:** [Halla sector - Legends](<https://starwars.fandom.com/wiki/Halla_sector/Legends>)  
 > **System:** [Omiddelon system - Legends](<https://starwars.fandom.com/wiki/Omiddelon_system/Legends>)  
+> **Suns:** [Omiddelon system's star](<https://starwars.fandom.com/wiki/Omiddelon_system's_star>)  
 
 > [!note] World
 > **Class:** Terrestrial  

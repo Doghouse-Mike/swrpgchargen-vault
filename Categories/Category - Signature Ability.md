@@ -21,9 +21,10 @@ If the career book has not been released, that career doesn't have any **signatu
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (44)
+## Pages in this category (48)
 
 - [[Always Get My Mark]]
+- [[Always Get My Mark (reSpec)]]
 - [[Calling In A Favor]]
 - [[Counterespionage]]
 - [[Deadly Reputation]]
@@ -41,16 +42,19 @@ If the career book has not been released, that career doesn't have any **signatu
 - [[Peerless Interception]]
 - [[Prophecy]]
 - [[Rousing Oratory]]
+- [[Rousing Oratory (reSpec)]]
 - [[Sudden Discovery]]
 - [[The Bigger They Are|The Bigger They Are...]]
 - [[The Harder They Fall]]
 - [[This One is Mine]]
 - [[Unexpected Demise]]
 - [[Unmatched Authority]]
+- [[Unmatched Authority (reSpec)]]
 - [[Unmatched Calibration]]
 - [[Unmatched Courage]]
 - [[Unmatched Destiny]]
 - [[Unmatched Devastation]]
+- [[Unmatched Devastation (reSpec)]]
 - [[Unmatched Expertise]]
 - [[Unmatched Expertise (reSpec)]]
 - [[Unmatched Ferocity]]

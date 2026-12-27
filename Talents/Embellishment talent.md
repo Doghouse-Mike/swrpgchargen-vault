@@ -1,8 +1,8 @@
 ---
 title: "Embellishment talent"
 source: "https://star-wars-rpg-ffg.fandom.com/wiki/Embellishment_talent"
-revision: 25586
-archived: 2026-11-23
+revision: 25697
+archived: 2026-12-27
 categories:
   - "[[Category - Homebrew]]"
   - "[[Category - ReSpecialized]]"
@@ -11,6 +11,7 @@ activation: "Passive"
 ranked: true
 trees:
   - "[[Propagandist (reSpec)]]"
+  - "[[Figurehead (reSpec)]]"
 homebrew: true
 tags:
   - fandom/star-wars-rpg-ffg
@@ -21,13 +22,13 @@ This is a homebrew article from a community-produced homebrew sourcebook!
 
 ## Embellishment
 
-Source: [^0-1]
+Source: [^0-1][^2]
 
 - **Activation:** Passive
 - **Ranked:** Yes
-- **Trees:** [[Propagandist (reSpec)]] (2)
+- **Trees:** [[Propagandist (reSpec)]] (2), [[Figurehead (reSpec)]] (1)
 
-The character adds a [[Narrative Dice#Boost (Blue)|boost die]] per rank of Embellishment to checks made to convince others of their allies' deeds or reputation. Additionally, when any character's Duty would increase by 1 or more, it increases that amount plus 1 per rank of Embellishment instead.
+The character adds \[a\] [[Narrative Dice#Boost (Blue)|boost]] \[die\] per rank of Embellishment to checks made to convince others of their allies' deeds or reputation. Additionally, when any character's Duty would increase by 1 or more, it increases that amount plus 1 per rank of Embellishment instead.
 
 ### Improved
 
@@ -52,3 +53,4 @@ Source: [^0-1]
 Once per session, the character may spend Destiny point to add [[Narrative Dice#Success|success results]] equal to their ranks of Embellishment to an ally's check before it is rolled. If that ally's Duty triggered this session, they mad add a [[Narrative Dice#Triumph|triumph result]] to the check instead. This could be the result of character's involvement, or simply the character witnessing or recording their ally's heroic deeds.
 
 [^0-1]: [[Category - ReSpecialized|The reSpecialized Project]]'s Propagandist Folio
+[^2]: [[Category - ReSpecialized|The reSpecialized Project]]'s Figurehead Folio

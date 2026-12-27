@@ -1,8 +1,8 @@
 ---
 title: "Ajan Kloss"
 source: "https://starwars.fandom.com/wiki/Ajan_Kloss"
-revision: 15880932
-archived: 2026-12-02
+revision: 15910227
+archived: 2026-12-27
 categories:
   - "Category - Cademimu sector locations"
   - "Category - Canon articles"
@@ -20,6 +20,8 @@ sector:
 system:
   - "Ajara system"
 grid_square: "L-5"
+moons:
+  - "2"
 orbits:
   - "[[Ajara]]"
 class:
@@ -77,6 +79,7 @@ tags:
 > | System | [Ajara system](<https://starwars.fandom.com/wiki/Ajara_system>)[^Encyclopedia-3] |
 > | Grid square | [L-5](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Coordinates-4] |
 > | Orbited body | [[Ajara]][^TROS-VD-1] |
+> | Moons | 2[^TROS-VD-1] |
 > | **Physical information** | |
 > | Class | Terrestrial[^Episode-IX-5] |
 > | Diameter | 11,353 [kilometers](<https://starwars.fandom.com/wiki/Kilometer>)[^TROS-VD-1] |
@@ -124,7 +127,7 @@ Prior to the [outbreak](<https://starwars.fandom.com/wiki/Battle_of_Scarif>) of 
 
 After the Battle of Endor, Organa undertook Jedi training from her brother.
 
-Yet it served as a training ground for [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) and his sister, [Leia Organa](<https://starwars.fandom.com/wiki/Leia_Skywalker_Organa_Solo>) at the latter's suggestion sometime after the [Battle of Endor](<https://starwars.fandom.com/wiki/Battle_of_Endor>), where Skywalker trained Organa in the ways of the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) as his first [[Padawan|student]].[^TROS-VD-1] She utilized her lightsaber for [sparring sessions](<https://starwars.fandom.com/wiki/Lightsaber_combat>) during her time as her [twin](<https://starwars.fandom.com/wiki/Twin>) brother's first Padawan,[^Episode-IX-5] and became immensely skilled with the blade.[^TROSEE-6] Organa discontinued her training after she told Skywalker that she had sensed the [death](<https://starwars.fandom.com/wiki/Death>) of [her son](<https://starwars.fandom.com/wiki/Ben_Solo>) at the end of her path.[^Episode-IX-5]
+Yet it served as a training ground for [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) and his sister, [Leia Organa](<https://starwars.fandom.com/wiki/Leia_Skywalker_Organa_Solo>) at the latter's suggestion sometime after the [Battle of Endor](<https://starwars.fandom.com/wiki/Battle_of_Endor>), where Skywalker trained Organa in the ways of the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) as his first [[Padawan|student]].[^TROS-VD-1] She utilized her [lightsaber](<https://starwars.fandom.com/wiki/Leia's_lightsaber>) for [sparring sessions](<https://starwars.fandom.com/wiki/Lightsaber_combat>) during her time as her [twin](<https://starwars.fandom.com/wiki/Twin>) brother's first Padawan,[^Episode-IX-5] and became immensely skilled with the blade.[^TROSEE-6] Organa discontinued her training after she told Skywalker that she had sensed the [death](<https://starwars.fandom.com/wiki/Death>) of [her son](<https://starwars.fandom.com/wiki/Ben_Solo>) at the end of her path.[^Episode-IX-5]
 
 After the formation of the [New Republic](<https://starwars.fandom.com/wiki/New_Republic>), Ajan Kloss served as a quiet waypoint between Republic outposts.[^Squadrons-7]
 
@@ -216,4 +219,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/Ajan_Kloss)
 
 - Related categories:
-- Ajan Kloss locations
+- [Ajan Kloss locations](<https://starwars.fandom.com/wiki/Category:Ajan_Kloss_locations>)

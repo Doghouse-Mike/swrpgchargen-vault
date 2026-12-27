@@ -470,7 +470,7 @@ Simply being a bounty hunter is often enough to make the dregs of the galactic u
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (84)
+## Pages in this category (86)
 
 - [['Firecaller' Light Flame Projector|"Firecaller" Light Flame Projector]]
 - [['Impact' Repulsor Cannon|"Impact" Repulsor Cannon]]
@@ -479,6 +479,7 @@ Simply being a bounty hunter is often enough to make the dregs of the galactic u
 - [[Aggressor Assault Fighter]]
 - [[All-Terrain Driver talent]]
 - [[Always Get My Mark]]
+- [[Always Get My Mark (reSpec)]]
 - [[Anti-Armor Micro-Rocket]]
 - [[Armored Drop Suit]]
 - [[Assassin]]
@@ -554,5 +555,6 @@ Simply being a bounty hunter is often enough to make the dregs of the galactic u
 - [[Unarmed Parry talent]]
 - [[Under-barrel Micro-Rocket Rack]]
 - [[Unmatched Devastation]]
+- [[Unmatched Devastation (reSpec)]]
 - [[XL-3c Guardsman Patrol Airspeeder]]
 - [[YV-666 Light Freighter]]

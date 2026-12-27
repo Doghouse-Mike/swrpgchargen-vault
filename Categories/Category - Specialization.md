@@ -17,7 +17,7 @@ An important consideration at this stage is the fact that a character’s career
 
 %% fandom2obsidian: category members below, regenerated each run %%
 
-## Pages in this category (195)
+## Pages in this category (200)
 
 - [[Acolyte]]
 - [[Advisor]]
@@ -81,6 +81,7 @@ An important consideration at this stage is the fact that a character’s career
 - [[Entrepreneur (reSpec)]]
 - [[Executioner]]
 - [[Figurehead]]
+- [[Figurehead (reSpec)]]
 - [[First Order Defector]]
 - [[First Order Loyalist]]
 - [[Force Adherent]]
@@ -108,6 +109,7 @@ An important consideration at this stage is the fact that a character’s career
 - [[Imperial Loyalist]]
 - [[Infiltrator]]
 - [[Instructor]]
+- [[Instructor (reSpec)]]
 - [[Interrogator]]
 - [[Investigator]]
 - [[Jedi Archivist]]
@@ -197,12 +199,15 @@ An important consideration at this stage is the fact that a character’s career
 - [[Sorcerer]]
 - [[Soresu Defender]]
 - [[Squadron Leader]]
+- [[Squadron Leader (reSpec)]]
 - [[Starfighter Ace]]
 - [[Steel Hand Adept]]
 - [[Strategist]]
+- [[Strategist (reSpec)]]
 - [[Survivalist]]
 - [[Survivalist (reSpec)]]
 - [[Tactician]]
+- [[Tactician (reSpec)]]
 - [[Teacher]]
 - [[Temple Guardian]]
 - [[Thief]]

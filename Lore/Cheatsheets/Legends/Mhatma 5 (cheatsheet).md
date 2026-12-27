@@ -26,7 +26,6 @@ tags:
 > **Region:** [Mid Rim - Legends](<https://starwars.fandom.com/wiki/Mid_Rim/Legends>)  
 > **Sector:** [Freestanding subsectors - Legends](<https://starwars.fandom.com/wiki/Freestanding_subsectors/Legends>)  
 > **System:** [Mhatma system - Legends](<https://starwars.fandom.com/wiki/Mhatma_system/Legends>)  
-> **Orbital position:** 5  
 
 > [!note] World
 > **Class:** Terrestrial  
