@@ -8525,7 +8525,7 @@ var CharacterView = class extends import_obsidian.ItemView {
     el.createDiv({ cls: "swrpg-muted", text: minion ? `Tick the group's skills. A group of ${n.groupSize} rolls them at rank ${Math.min(5, n.groupSize - 1)}.` : "Set ranks directly \u2014 adversaries don't pay XP." });
     const t = el.createEl("table", { cls: "swrpg-skills" });
     const cg = t.createEl("colgroup");
-    for (const w of ["auto", "4em", "9em", "8em"]) cg.createEl("col").style.width = w;
+    for (let i = 1; i <= 4; i++) cg.createEl("col", { cls: `swrpg-npccol-${i}` });
     for (const type of ["General", "Combat", "Knowledge"]) {
       const gr = t.createEl("tr", { cls: "swrpg-skill-group" });
       gr.createEl("th", { text: `${type} skills`, attr: { colspan: "4" } });
@@ -8814,10 +8814,7 @@ var CharacterView = class extends import_obsidian.ItemView {
     el.createDiv({ cls: "swrpg-muted", text: `Free ranks used ${freeUsed} of ${budget}. Rank cap ${cap}${c.creationDone ? "" : " during creation"}. Career skills cost 5 \xD7 new rank; others +5.` });
     const t = el.createEl("table", { cls: "swrpg-skills" });
     const cols = t.createEl("colgroup");
-    ["34%", "9%", "14%", "14%", "7%", "7%", "15%"].forEach((w, i) => {
-      const col = cols.createEl("col", { cls: `swrpg-col-${i + 1}` });
-      col.style.width = w;
-    });
+    for (let i = 1; i <= 7; i++) cols.createEl("col", { cls: `swrpg-col-${i}` });
     const h = t.createEl("thead").createEl("tr");
     for (const x of ["Skill", "Career", "Free", "Bought", "Rank", "Next", "Dice"]) h.createEl("th", { text: x });
     const body = t.createEl("tbody");
@@ -8948,8 +8945,7 @@ var CharacterView = class extends import_obsidian.ItemView {
         const owned = e.talents.includes(i);
         const reachable = r.reachable(sp, e.talents, i);
         const box = grid.createDiv({ cls: `swrpg-talent ${owned ? "is-owned" : reachable ? "is-open" : "is-locked"}` });
-        box.style.gridRow = String(row * 2 + 1);
-        box.style.gridColumn = String(col * 2 + 1);
+        box.setCssStyles({ gridRow: String(row * 2 + 1), gridColumn: String(col * 2 + 1) });
         const top = box.createDiv({ cls: "swrpg-talent-top" });
         top.createSpan({ text: `${talentCost(i)}`, cls: "swrpg-talent-cost" });
         if (t?.activation) top.createSpan({ text: t.activation.replace(/^Active \((.*)\)$/, "$1"), cls: "swrpg-talent-act" });
@@ -8991,8 +8987,7 @@ var CharacterView = class extends import_obsidian.ItemView {
   }
   connector(grid, row, col, dir, joined2, lit) {
     const k = grid.createDiv({ cls: `swrpg-link swrpg-link-${dir} ${joined2 === null ? "is-unknown" : joined2 ? "is-joined" : "is-gap"} ${lit && joined2 !== false ? "is-lit" : ""}` });
-    k.style.gridRow = String(row);
-    k.style.gridColumn = String(col);
+    k.setCssStyles({ gridRow: String(row), gridColumn: String(col) });
   }
   force(el, c, r) {
     const ix = r.ix;
@@ -9156,8 +9151,7 @@ var CharacterView = class extends import_obsidian.ItemView {
       const owned = p.nodes.includes(id);
       const ok = buyable(t, p.nodes, n);
       const box = grid.createDiv({ cls: `swrpg-talent swrpg-power ${owned ? "is-owned" : ok ? "is-open" : "is-locked"}` });
-      box.style.gridRow = String(n.row * 2 + 1);
-      box.style.gridColumn = `${n.col * 2 + 1} / span ${n.span * 2 - 1}`;
+      box.setCssStyles({ gridRow: String(n.row * 2 + 1), gridColumn: `${n.col * 2 + 1} / span ${n.span * 2 - 1}` });
       const top = box.createDiv({ cls: "swrpg-talent-top" });
       top.createSpan({ text: `${n.cost}`, cls: "swrpg-talent-cost" });
       box.createDiv({ cls: "swrpg-talent-name", text: n.name });
