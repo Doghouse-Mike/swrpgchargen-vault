@@ -1,8 +1,8 @@
 ---
 title: "Ajan Kloss"
 source: "https://starwars.fandom.com/wiki/Ajan_Kloss"
-revision: 15910227
-archived: 2026-12-27
+revision: 15911760
+archived: 2026-12-29
 categories:
   - "Category - Cademimu sector locations"
   - "Category - Canon articles"
@@ -101,7 +101,7 @@ tags:
 
 Ajan Kloss was a lush, verdant moon.
 
-Although Ajan Kloss was a [moon](<https://starwars.fandom.com/wiki/Moon>), it had two moons of its own. Its [gas giant](<https://starwars.fandom.com/wiki/Gas_giant>) shielded it from harmful radiation. The [jungle](<https://starwars.fandom.com/wiki/Jungle>) resonated with life and [Resistance](<https://starwars.fandom.com/wiki/Resistance>) scouts would routinely check for new [[Species|species]] to be used in medicine, though the moist environment meant [technicians](<https://starwars.fandom.com/wiki/Technician>) had to work double-time to moisture proof electronics. Other annoyances on the [planet](<https://starwars.fandom.com/wiki/Planet>) included [[Fungus|fungal]] and insect infections, but there were no large predators on the moon.[^TROS-VD-1] [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) compared Ajan Kloss with the planet [[Dagobah]], where he trained years before with [Yoda](<https://starwars.fandom.com/wiki/Yoda>). He noted that the similarities between Dagobah and Ajan Kloss were that they were wet, warm, [green](<https://starwars.fandom.com/wiki/Color>) and overflowing with life, but the main difference was that Ajan Kloss did not smell bad.[^TROSEE-6] The [[Ajara]] gas giant reflected sunlight onto the moon's surface, allowing [[Plant|plants]] to gain sustenance even at night.[^TROS-VD-1]
+Ajan Kloss was a [moon](<https://starwars.fandom.com/wiki/Moon>) orbiting the [gas giant](<https://starwars.fandom.com/wiki/Gas_giant>) [[Ajara]][^TROS-VD-1] in the [Ajara system](<https://starwars.fandom.com/wiki/Ajara_system>)[^Encyclopedia-3] of the [Cademimu sector](<https://starwars.fandom.com/wiki/Cademimu_sector>) in the Outer Rim territories. Ajan Kloss itself had two moons of its own, and was shielded from harmful radiation by Ajara. The [jungle](<https://starwars.fandom.com/wiki/Jungle>) resonated with life and [Resistance](<https://starwars.fandom.com/wiki/Resistance>) scouts would routinely check for new [[Species|species]] to be used in medicine, though the moist environment meant [technicians](<https://starwars.fandom.com/wiki/Technician>) had to work double-time to moisture proof electronics. Other annoyances on the [planet](<https://starwars.fandom.com/wiki/Planet>) included [[Fungus|fungal]] and insect infections, but there were no large predators on the moon.[^TROS-VD-1] [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) compared Ajan Kloss with the planet [[Dagobah]], where he trained years before with [Yoda](<https://starwars.fandom.com/wiki/Yoda>). He noted that the similarities between Dagobah and Ajan Kloss were that they were wet, warm, [green](<https://starwars.fandom.com/wiki/Color>) and overflowing with life, but the main difference was that Ajan Kloss did not smell bad.[^TROSEE-6] The [[Ajara]] gas giant reflected sunlight onto the moon's surface, allowing [[Plant|plants]] to gain sustenance even at night.[^TROS-VD-1]
 
 ## History
 

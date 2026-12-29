@@ -1,8 +1,8 @@
 ---
 title: "Siniteen"
 source: "https://starwars.fandom.com/wiki/Siniteen"
-revision: 15894727
-archived: 2026-12-21
+revision: 15912103
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Mid Rim sentient species"
@@ -41,7 +41,7 @@ tags:
 > ―[Grand Moff](<https://starwars.fandom.com/wiki/Grand_Moff>) [Lozen Tolruck](<https://starwars.fandom.com/wiki/Lozen_Tolruck>)
 >
 
-The **Siniteen** were a [[Humanoid|humanoid]] [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] that were [native](<https://starwars.fandom.com/wiki/Homeworld>) to [[Mileva]]. They were distinguished by their [[Brain|brain]]-shaped heads and hyperintelligence. They were capable of calculating [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>) coordinates without the aid of a [computer navigator](<https://starwars.fandom.com/wiki/Navigation_computer>). Siniteens were present in a wide variety of roles across [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>), ranging from [bounty hunters](<https://starwars.fandom.com/wiki/Bounty_hunter>) to [politicians](<https://starwars.fandom.com/wiki/Politics>).
+The **Siniteen** were a [[Humanoid|humanoid]] [sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] that were [native](<https://starwars.fandom.com/wiki/Homeworld>) to [[Mileva]]. They were distinguished by their [[Brain|brain]]-shaped heads and extreme intelligence. They were capable of calculating [hyperspace](<https://starwars.fandom.com/wiki/Hyperspace>) coordinates without the aid of a [computer navigator](<https://starwars.fandom.com/wiki/Navigation_computer>). Siniteens were present in a wide variety of roles across [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>), ranging from [bounty hunters](<https://starwars.fandom.com/wiki/Bounty_hunter>) to [politicians](<https://starwars.fandom.com/wiki/Politics>).
 
 ## Biology and appearance
 
