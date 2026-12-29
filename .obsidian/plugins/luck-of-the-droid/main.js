@@ -10503,7 +10503,7 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
         const root = this.opts.rulesRoot.trim().replace(/^\/+|\/+$/g, "");
         const ruleFolders = Object.fromEntries(Object.entries(this.opts.folders).map(([k, f]) => [k, root ? `${root}/${f}` : f]));
         const folders = Object.values(ruleFolders).map((f) => f.replace(/\/$/, "") + "/");
-        const files = this.app.vault.getMarkdownFiles().filter((f) => folders.some((d) => f.path.startsWith(d)));
+        const files = [...new Map(folders.flatMap((d) => this.markdownIn(d)).map((f) => [f.path, f])).values()];
         const src = await Promise.all(files.map(async (f) => ({ path: f.path, text: await this.app.vault.cachedRead(f) })));
         let comp = buildCompendium(src, ruleFolders);
         this.fromVault = comp.specs.length > 0 && comp.skills.length > 0;
@@ -10653,14 +10653,22 @@ var SwrpgPlugin = class extends import_obsidian2.Plugin {
       await this.openView(file);
     }).open();
   }
+  /** Markdown notes in a folder and its subfolders (only that folder is read, not the whole vault). */
+  markdownIn(folder) {
+    const dir = this.app.vault.getFolderByPath((0, import_obsidian2.normalizePath)(folder.replace(/\/+$/, "")));
+    const out = [];
+    if (dir) import_obsidian2.Vault.recurseChildren(dir, (f) => {
+      if (f instanceof import_obsidian2.TFile && f.extension === "md") out.push(f);
+    });
+    return out;
+  }
   /** Vault adversary notes (by their adversary_type property) plus any imported Star Wars Adversaries library. */
   async templates() {
     const out = [];
     const root = this.opts.rulesRoot.trim().replace(/^\/+|\/+$/g, "");
     const adv = root && !this.opts.adversaryFolder.startsWith(root + "/") ? `${root}/${this.opts.adversaryFolder}` : this.opts.adversaryFolder;
     const folder = (0, import_obsidian2.normalizePath)(adv) + "/";
-    for (const f of this.app.vault.getMarkdownFiles()) {
-      if (!f.path.startsWith(folder)) continue;
+    for (const f of this.markdownIn(folder)) {
       const fm = this.app.metadataCache.getFileCache(f)?.frontmatter;
       if (!fm?.adversary_type) continue;
       out.push({ label: `${f.basename} \u2014 ${String(fm.adversary_type)} \xB7 vault`, note: { name: f.basename, path: f.path, fm, body: "" } });
@@ -10768,8 +10776,8 @@ Not matched:
   /** Memory Cores and Motivators options: from a note of that name (the whole book), else the wiki's Droid Hardware page. */
   async upgradePresets() {
     const ix = (await this.rules()).ix;
-    const files = this.app.vault.getMarkdownFiles();
-    const f = files.find((x) => x.basename === "Memory Cores and Motivators") ?? files.find((x) => x.basename === "Droid Hardware");
+    const byName = (n) => this.app.metadataCache.getFirstLinkpathDest(n, "");
+    const f = byName("Memory Cores and Motivators") ?? byName("Droid Hardware");
     if (f) return parseUpgradeNote(await this.app.vault.cachedRead(f), ix, f.basename);
     const up = (await this.bundle()).upgrades;
     const name = up["Memory Cores and Motivators"] ? "Memory Cores and Motivators" : "Droid Hardware";
@@ -10786,14 +10794,17 @@ Not matched:
   async exportAllSwa() {
     const rules = await this.rules();
     const out = [];
-    for (const f of this.app.vault.getMarkdownFiles()) {
+    const seen = /* @__PURE__ */ new Set();
+    for (const f of [...this.markdownIn(this.opts.charactersFolder), ...this.markdownIn(this.opts.npcFolder)]) {
+      if (seen.has(f.path)) continue;
+      seen.add(f.path);
       const text = await this.app.vault.cachedRead(f);
       if (!isCharacterNote(text)) continue;
       const c = readCharacter(text);
       if (c && isNpc(c)) out.push(npcToSwa(c, rules));
     }
     if (!out.length) {
-      new import_obsidian2.Notice("No builder NPCs in this vault yet.");
+      new import_obsidian2.Notice("No builder NPCs in the characters or NPC folders yet.");
       return;
     }
     await this.saveExport("swrpg-npcs.swa.json", JSON.stringify(out, null, 1), "application/json");
