@@ -6909,6 +6909,7 @@ function itemStats(i, ix) {
     defense: a?.defense ?? 0,
     hardPoints: w?.hardPoints ?? a?.hardPoints ?? null,
     price: w?.price ?? a?.price ?? g?.price ?? null,
+    hands: 1,
     notes: []
   };
   const s = i.stats ?? {};
@@ -6932,6 +6933,9 @@ function itemStats(i, ix) {
       if (!n) continue;
       if (!applyEffect(st, opt, n)) st.notes.push(`${att.name} mod${n > 1 ? ` \xD7${n}` : ""}: ${unlink(opt)}`);
     }
+  }
+  if (i.kind === "weapon") {
+    st.hands = s.hands ?? (i.attachments.some((x) => /pistol grip/i.test(x.name)) ? 1 : /ranged \(heavy\)|gunnery/i.test(st.skill) ? 2 : 1);
   }
   return st;
 }
@@ -7012,6 +7016,13 @@ var Rules = class {
   ix;
   species(c) {
     return this.ix.species.get(c.species);
+  }
+  /** Hands: two, four for species with Additional Limbs, plus any added (cybernetic arms). */
+  handsAvailable(c) {
+    return (/additional limbs/i.test(this.species(c)?.abilities ?? "") ? 4 : 2) + (c.extraHands ?? 0);
+  }
+  handsInUse(c) {
+    return c.inventory.filter((i) => i.kind === "weapon" && i.inHand && i.equipped).reduce((a, i) => a + itemStats(i, this.ix).hands, 0);
   }
   career(c) {
     return this.ix.career.get(c.career);
@@ -7293,6 +7304,8 @@ var Rules = class {
     const fr = this.derived(c).forceRating;
     const armour = c.inventory.filter((i) => i.kind === "armour" && i.equipped);
     if (armour.length > 1) w.push(`${armour.length} suits of armour are worn; the rules allow only one at a time, but the soak shown adds them all up (defence uses the best).`);
+    const hu = this.handsInUse(c), ha = this.handsAvailable(c);
+    if (hu > ha) w.push(`The weapons in hand need ${hu} hands; the character has ${ha}.`);
     if (/droid/i.test(c.species) && (fr > 0 || c.powers.length)) w.push("Droids can't become Force-sensitive or have a Force rating (Mechanical Being).");
     for (const p of c.powers) {
       const t = this.powerTree(p.kind, p.name);
@@ -9217,6 +9230,16 @@ var CharacterView = class extends import_obsidian.ItemView {
       const list = c.inventory.filter((i) => i.kind === kind);
       if (!list.length) continue;
       el.createEl("h3", { text: kind === "weapon" ? "Weapons" : kind === "armour" ? "Armour" : "Gear" });
+      if (kind === "weapon") {
+        const used = r.handsInUse(c), have = r.handsAvailable(c);
+        const hr = el.createDiv({ cls: "swrpg-row swrpg-muted swrpg-hands" });
+        hr.createSpan({ text: `Hands in use: ${used} / ${have} \xB7 extra arms (cybernetics etc.):` }).title = "Rule of thumb: Ranged (Heavy) and Gunnery weapons take two hands, everything else one; a Pistol Grip makes a long gun one-handed. Species with Additional Limbs have four. Override a weapon's hands in its stats.";
+        this.num(hr, c.extraHands ?? 0, (v) => {
+          if (v > 0) c.extraHands = v;
+          else delete c.extraHands;
+        }, "swrpg-num tiny");
+        if (used > have) el.createDiv({ cls: "swrpg-inline-warn", text: `\u26A0 The weapons in hand need ${used} hands; ${c.name || "the character"} has ${have}. Untick \u201Cin hand\u201D on one, or set a weapon's Hands in its stats if it can be used one-handed.` });
+      }
       const worn = kind === "armour" ? list.filter((i) => i.equipped).length : 0;
       if (worn > 1) el.createDiv({ cls: "swrpg-inline-warn", text: `\u26A0 ${worn} suits of armour are worn. By the book only one counts at a time; untick \u201Cworn\u201D on any you've taken off, or keep them if your table allows layering (soak adds up, defence uses the best).` });
       for (const i of list) this.itemCard(el, c, r, i, pay);
@@ -9242,8 +9265,23 @@ var CharacterView = class extends import_obsidian.ItemView {
     eq.checked = i.equipped;
     eq.onchange = () => {
       i.equipped = eq.checked;
+      if (!eq.checked) delete i.inHand;
       this.changed();
     };
+    if (i.kind === "weapon") {
+      const hl = hd.createEl("label", { cls: "swrpg-toggle", text: "in hand" });
+      hl.title = "Held ready: counts against the character's hands";
+      const h = hl.createEl("input", { type: "checkbox" });
+      hl.prepend(h);
+      h.checked = !!i.inHand;
+      h.onchange = () => {
+        if (h.checked) {
+          i.inHand = true;
+          i.equipped = true;
+        } else delete i.inHand;
+        this.changed();
+      };
+    }
     const spacer = hd.createDiv({ cls: "swrpg-grow" });
     void spacer;
     this.button(hd, this.openStats.has(idx) ? "Hide stats" : i.custom ? "Edit stats" : "Override stats", () => {
@@ -9260,7 +9298,7 @@ var CharacterView = class extends import_obsidian.ItemView {
     if (i.kind === "weapon") {
       const s = ix.findSkill(st.skill);
       const p = s ? r.skillPool(c, s) : null;
-      line.setText(`${s?.display ?? (st.skill || "no skill")} \xB7 damage ${st.addsBrawn ? `${r.char(c, "brawn") + st.damage} (Br+${st.damage})` : st.damage} \xB7 crit ${st.crit ?? "\u2014"} \xB7 ${st.range || "\u2014"}${st.qualities.length ? ` \xB7 ${st.qualities.join(", ")}` : ""} \xB7 enc ${st.encumbrance ?? "\u2014"} ${p ? dice(p.proficiency, p.ability) : ""}`);
+      line.setText(`${s?.display ?? (st.skill || "no skill")} \xB7 damage ${st.addsBrawn ? `${r.char(c, "brawn") + st.damage} (Br+${st.damage})` : st.damage} \xB7 crit ${st.crit ?? "\u2014"} \xB7 ${st.range || "\u2014"}${st.qualities.length ? ` \xB7 ${st.qualities.join(", ")}` : ""} \xB7 enc ${st.encumbrance ?? "\u2014"} \xB7 ${st.hands === 1 ? "one hand" : `${st.hands} hands`} ${p ? dice(p.proficiency, p.ability) : ""}`);
     } else if (i.kind === "armour") line.setText(`soak ${st.soak} \xB7 defence ${st.defense} \xB7 enc ${st.encumbrance ?? "\u2014"}${st.qualities.length ? ` \xB7 ${st.qualities.join(", ")}` : ""}`);
     else line.setText(`enc ${st.encumbrance ?? "\u2014"}`);
     for (const n of st.notes) card.createDiv({ cls: "swrpg-muted swrpg-item-note", text: `\u2022 ${n}` });
@@ -9395,6 +9433,7 @@ var CharacterView = class extends import_obsidian.ItemView {
       numField("Crit", "crit");
       textField("Range", "range", "Medium");
       textField("Qualities (comma-separated)", "special", "Stun setting, Pierce 1");
+      numField("Hands", "hands");
     }
     if (i.kind === "armour") {
       numField("Soak", "soak");
