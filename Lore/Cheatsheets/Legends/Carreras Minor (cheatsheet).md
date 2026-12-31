@@ -27,6 +27,7 @@ tags:
 
 > [!note] World
 > **Atmosphere:** Type III (breath mask required)  
+> **Fauna:** [Unidentified Carreras Minor tentacled serpent](<https://starwars.fandom.com/wiki/Unidentified_Carreras_Minor_tentacled_serpent>)  
 
 ## Through the eras
 

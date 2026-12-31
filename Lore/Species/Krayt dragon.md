@@ -6,8 +6,8 @@ aliases:
   - "Krayt Dragons"
   - "Kraytdraco spectatus"
 source: "https://starwars.fandom.com/wiki/Krayt_dragon"
-revision: 15815503
-archived: 2026-12-02
+revision: 15913845
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -97,7 +97,7 @@ A leviathan krayt dragon chased Vess and her pet merqaal.
 
 In [3 ABY](<https://starwars.fandom.com/wiki/3_ABY>), a [[Leviathan krayt dragon|leviathan krayt dragon]] pearl was stolen from Tusken Raiders by bandits. Criminal [Kay Vess](<https://starwars.fandom.com/wiki/Kay_Vess>) recovered the pearl for the Tuskens in exchange for [[Sullustan]] [Hoss](<https://starwars.fandom.com/wiki/Hoss>), who was held hostage by the Tuskens. During her search for a tooth coming from a [[Sarlacc|sarlacc]]'s second mouth, Vess found a krayt dragon of the same subspecies. Soldiers of the [Galactic Empire](<https://starwars.fandom.com/wiki/Galactic_Empire>) began advancing into the dragons' territory, which wasn't exactly considered bad for the inhabitants of Tatooine, as the dragons could kill many of them.[^Star-Wars-Outlaws-20]
 
-Prior to the [death](<https://starwars.fandom.com/wiki/Death>) of [Jabba Desilijic Tiure](<https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure>) in [4 ABY](<https://starwars.fandom.com/wiki/4_ABY>),[^Date-21] the [[Hutt]] owned a young dragon on his [LO-KD57](<https://starwars.fandom.com/wiki/LO-KD57>) [sail barge](<https://starwars.fandom.com/wiki/Sail_barge>), the *[Khetanna](<https://starwars.fandom.com/wiki/Khetanna>)*. The [[Gran]] [Ree-Yees](<https://starwars.fandom.com/wiki/Ree-Yees>) distracted the dragon with a bone while he looked for Jabba's [[Frog-dog|frog-dog]], [Buboicullaar](<https://starwars.fandom.com/wiki/Buboicullaar>).[^Dirty-22]
+Prior to the [death](<https://starwars.fandom.com/wiki/Death>) of [Jabba Desilijic Tiure](<https://starwars.fandom.com/wiki/Jabba_Desilijic_Tiure>) in [4 ABY](<https://starwars.fandom.com/wiki/4_ABY>),[^Date-21] the [[Hutt]] owned a young dragon on his [LO-KD57](<https://starwars.fandom.com/wiki/LO-KD57_sail_barge>) [sail barge](<https://starwars.fandom.com/wiki/Sail_barge>), the *[Khetanna](<https://starwars.fandom.com/wiki/Khetanna>)*. The [[Gran]] [Ree-Yees](<https://starwars.fandom.com/wiki/Ree-Yees>) distracted the dragon with a bone while he looked for Jabba's [[Frog-dog|frog-dog]], [Buboicullaar](<https://starwars.fandom.com/wiki/Buboicullaar>).[^Dirty-22]
 
 ### New Republic Era
 

@@ -3,28 +3,19 @@ title: "Toad"
 aliases:
   - "Toad/Canon"
 source: "https://starwars.fandom.com/wiki/Toad"
-revision: 15912745
-archived: 2026-12-29
+revision: 15913504
+archived: 2026-12-31
 categories:
-  - "Category - Amphibians"
   - "Category - Canon articles"
   - "Category - Creatures of unspecified diet"
   - "Category - Species of undefined sentience"
 counterpart: "Toad - Legends"
-classification:
-  - "Amphibian"
 continuity: "Canon"
 kind: "Species"
 tags:
   - fandom/starwars
 ---
 **Other version:** [Legends](<https://starwars.fandom.com/wiki/Toad/Legends>)
-
-> [!infobox|species] Toad
-> | | |
-> |---|---|
-> | **Biological classification** | |
-> | Classification | Amphibian |
 
 A **toad** was a creature whose body was similar to that of a [[Thunian wart-hornet]] minus the wings.[^The-Snare-1] [Luke Skywalker](<https://starwars.fandom.com/wiki/Luke_Skywalker>) used the terms "toad" and "[[Frog|frog]]" interchangeably.[^SYWtBaJ--2] [Leia Organa](<https://starwars.fandom.com/wiki/Leia_Skywalker_Organa_Solo>) once compared [Emperor](<https://starwars.fandom.com/wiki/Galactic_Emperor>) [Palpatine](<https://starwars.fandom.com/wiki/Darth_Sidious>) to an "evil old toad."[^PSFB-3] On [[Jelucan]], youth played [Lizard-toad-snake](<https://starwars.fandom.com/wiki/Lizard-toad-snake>), a zero-sum hand game in which "toad" would trump "lizard."[^Lost-Stars-4]
 
