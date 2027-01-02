@@ -1,8 +1,8 @@
 ---
 title: "Hiorin"
 source: "https://starwars.fandom.com/wiki/Hiorin"
-revision: 15483460
-archived: 2026-12-02
+revision: 15915566
+archived: 2027-01-02
 categories:
   - "Category - Ash Worlds locations"
   - "Category - Astronomical objects in the Outer Rim Territories"
@@ -20,6 +20,9 @@ system:
 grid_square: "T-6"
 class:
   - "Terrestrial"
+terrain:
+  - "Rocky"
+  - "Forest"
 points_of_interest:
   - "Mareti Base"
 continuity: "Canon"
@@ -37,8 +40,10 @@ tags:
 > | Sector | [Ash Worlds](<https://starwars.fandom.com/wiki/Ash_Worlds>)[^Appendix-3] |
 > | System | [Hiorin system](<https://starwars.fandom.com/wiki/Hiorin_system>)[^Appendix-3] |
 > | Grid square | [T-6](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Appendix-3] |
+> | Suns | At least 1[^Aphra-31-1] |
 > | **Physical information** | |
 > | Class | Terrestrial[^Aphra-31-1] |
+> | Terrain | • [Rocky](<https://starwars.fandom.com/wiki/Stone>)[^Aphra-31-1]<br>• [Forest](<https://starwars.fandom.com/wiki/Forest>)[^Aphra-31-1] |
 > | Points of interest | [Mareti Base](<https://starwars.fandom.com/wiki/Mareti_Base>)[^Aphra-31-1] |
 
 **Hiorin** was a terrestrial astronomical object[^Aphra-31-1] in the [Hiorin system](<https://starwars.fandom.com/wiki/Hiorin_system>) in the [Ash Worlds](<https://starwars.fandom.com/wiki/Ash_Worlds>) of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>)[^Appendix-3] that was the site of [Mareti Base](<https://starwars.fandom.com/wiki/Mareti_Base>). After being [freed](<https://starwars.fandom.com/wiki/Battle_at_Amaxine_Station>) from the [Spark Eternal](<https://starwars.fandom.com/wiki/Spark_Eternal>)[^Aphra-31-1] between [3 ABY](<https://starwars.fandom.com/wiki/3_ABY>) and [4 ABY](<https://starwars.fandom.com/wiki/4_ABY>),[^Date-4] rogue [[Archaeologist|archaeologist]] [[Doctor]] [Chelli Lona Aphra](<https://starwars.fandom.com/wiki/Chelli_Lona_Aphra>) traveled to the base with her loved ones and friends who had helped free her.[^Aphra-31-1]

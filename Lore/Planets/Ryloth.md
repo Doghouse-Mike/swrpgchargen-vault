@@ -1,8 +1,8 @@
 ---
 title: "Ryloth"
 source: "https://starwars.fandom.com/wiki/Ryloth"
-revision: 15905660
-archived: 2026-12-21
+revision: 15919940
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems planets"
@@ -162,6 +162,8 @@ tags:
 >
 
 **Ryloth** was a [planet](<https://starwars.fandom.com/wiki/Planet>) in the [Ryloth system](<https://starwars.fandom.com/wiki/Ryloth_system>) of the [Outer Rim Territories](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>), and the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Twi'lek]] [[Species|species]]. Its terrain varied, filled with [jungles](<https://starwars.fandom.com/wiki/Jungle>), [mesas](<https://starwars.fandom.com/wiki/Mesa>), valleys, and [volcanoes](<https://starwars.fandom.com/wiki/Volcano>), and had an [atmosphere](<https://starwars.fandom.com/wiki/Atmosphere>) breathable for Twi'leks and [[Human|humans]] alike. A [forest](<https://starwars.fandom.com/wiki/Ryloth's_equatorial_forest>), filled with dangerous predators, covered its equator. Given the varied and dangerous terrain, Twi'leks lived in [caves](<https://starwars.fandom.com/wiki/Cave>) underground where it was safer.
+
+An expression invoking Ryloth was used by [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Elzar Mann](<https://starwars.fandom.com/wiki/Elzar_Mann>), who exclaimed, "By the seventh hell of Ryloth!" upon learning that the [Stormwall](<https://starwars.fandom.com/wiki/Stormwall>) had fallen. The phrase was used as an exclamation of surprise and triumph.[^Temptation-of-the-Force-4]
 
 ## Description
 

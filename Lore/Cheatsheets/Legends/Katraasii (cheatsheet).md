@@ -57,7 +57,7 @@ tags:
 
 > [!tip] Trade & places
 > **Major cities:** [Katraasii Spaceport](<https://starwars.fandom.com/wiki/Katraasii_Spaceport>)  
-> **Points of interest:** [Katraasii Droid Ballet Studio](<https://starwars.fandom.com/wiki/Katraasii_Droid_Ballet_Studio>), [Unidentified cantina 1 (Katraasii)](<https://starwars.fandom.com/wiki/Unidentified_cantina_1_(Katraasii)>), [Unidentified cantina 2 (Katraasii)](<https://starwars.fandom.com/wiki/Unidentified_cantina_2_(Katraasii)>)  
+> **Points of interest:** [Katraasii Droid Ballet Studio](<https://starwars.fandom.com/wiki/Katraasii_Droid_Ballet_Studio>), [Unidentified cantina 1 (Katraasii)](<https://starwars.fandom.com/wiki/Unidentified_cantina_1_(Katraasii)>), [Unidentified cantina 2 (Katraasii)](<https://starwars.fandom.com/wiki/Unidentified_cantina_2_(Katraasii)>), [Unidentified cantina 3 (Katraasii)](<https://starwars.fandom.com/wiki/Unidentified_cantina_3_(Katraasii)>)  
 
 ## Through the eras
 

@@ -1,8 +1,8 @@
 ---
 title: "Spotted spider"
 source: "https://starwars.fandom.com/wiki/Spotted_spider"
-revision: 15749723
-archived: 2026-12-03
+revision: 15919927
+archived: 2027-01-02
 categories:
   - "Category - Arachnids"
   - "Category - Canon articles"
@@ -30,7 +30,7 @@ tags:
 > ―Gavi and Kildo, to Ram Jomaram, about Eicho
 >
 
-**Spotted spiders** were a type of giant [[Spider|spider]]. During the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>), the [Jedi youngling](<https://starwars.fandom.com/wiki/Jedi_Initiate>) [Kildo](<https://starwars.fandom.com/wiki/Kildo>) put a jar of the spiders inside the [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Eicho](<https://starwars.fandom.com/wiki/Eicho>)'s bag when he returned to the [Outer Rim](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) [planet](<https://starwars.fandom.com/wiki/Planet>) [[Valo]]'s [Jedi temple](<https://starwars.fandom.com/wiki/Valo_Temple>). Eicho left the [temple](<https://starwars.fandom.com/wiki/Jedi_temple>) shortly afterward until he could recover from the incident.[^EFV-1] In [229 BBY](<https://starwars.fandom.com/wiki/229_BBY>),[^Date-2] after the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [youngling](<https://starwars.fandom.com/wiki/Youngling>) [Gavi](<https://starwars.fandom.com/wiki/Gavi_Takitaken>) told [[Padawan]] [Ram Jomaram](<https://starwars.fandom.com/wiki/Ram_Jomaram>) about the spotted spider incident, Kildo defended himself by saying the Master had deserved it for speaking rudely to his friend—the Jedi youngling [Tep Tep](<https://starwars.fandom.com/wiki/Tep_Tep>)—after she had brought a [[Rathtar|rathtar]] named [Bubbles](<https://starwars.fandom.com/wiki/Bubbles>) into the temple not long before that occasion.[^EFV-1]
+**Spotted spiders** were a type of giant [[Spider|spider]]. During the [High Republic Era](<https://starwars.fandom.com/wiki/High_Republic_Era>), the [Jedi youngling](<https://starwars.fandom.com/wiki/Jedi_Initiate>) [Kildo](<https://starwars.fandom.com/wiki/Kildo>) put a jar of the spiders inside the [Jedi Master](<https://starwars.fandom.com/wiki/Jedi_Master>) [Eicho](<https://starwars.fandom.com/wiki/Eicho>)'s bag when he returned to the [Outer Rim](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) [planet](<https://starwars.fandom.com/wiki/Planet>) [[Valo]]'s [Jedi temple](<https://starwars.fandom.com/wiki/Valo_Temple>). Eicho left the [temple](<https://starwars.fandom.com/wiki/Jedi_temple>) shortly afterward until he could recover from the incident.[^EFV-1] In [229 BBY](<https://starwars.fandom.com/wiki/229_BBY>),[^Date-2] after the [Jedi](<https://starwars.fandom.com/wiki/Jedi>) [youngling](<https://starwars.fandom.com/wiki/Youngling>) [Gavi](<https://starwars.fandom.com/wiki/Gavi_Takitaken>) told [[Padawan]] [Ram Jomaram](<https://starwars.fandom.com/wiki/Ram_Jomaram>) about the spotted spider incident, Kildo defended himself by saying the Master had deserved it for speaking rudely to his friend—the Jedi youngling [Tep Tep](<https://starwars.fandom.com/wiki/Tep_Tep>)—after she had brought a [[Rathtar|rathtar]] named [Bubbles](<https://starwars.fandom.com/wiki/Bubbles_(rathtar)>) into the temple not long before that occasion.[^EFV-1]
 
 ## Behind the scenes
 

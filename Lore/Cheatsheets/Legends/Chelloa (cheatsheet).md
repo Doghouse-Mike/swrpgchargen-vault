@@ -40,7 +40,7 @@ tags:
 > **Grid square:** M-17  
 > **Region:** [Outer Rim Territories - Legends](<https://starwars.fandom.com/wiki/Outer_Rim_Territories/Legends>), [Trailing Sectors - Legends](<https://starwars.fandom.com/wiki/Trailing_Sectors/Legends>)  
 > **Sector:** [Grumani sector - Legends](<https://starwars.fandom.com/wiki/Grumani_sector/Legends>)  
-> **System:** [Chelloan system](<https://starwars.fandom.com/wiki/Chelloan_system>)  
+> **System:** Chelloan system  
 
 > [!note] World
 > **Class:** Terrestrial  

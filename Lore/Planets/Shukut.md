@@ -1,8 +1,8 @@
 ---
 title: "Shukut"
 source: "https://starwars.fandom.com/wiki/Shukut"
-revision: 15148370
-archived: 2026-12-02
+revision: 15919547
+archived: 2027-01-02
 categories:
   - "Category - Astronomical objects in the Outer Rim Territories"
   - "Category - Canon articles"
@@ -36,7 +36,7 @@ tags:
 > | **Societal information** | |
 > | Other species | [[Human\|Humans]][^Scum-and-Villainy-3] |
 
-**Shukut** was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [Mandalorian](<https://starwars.fandom.com/wiki/Mandalorian>) [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) [Ketsu Onyo](<https://starwars.fandom.com/wiki/Ketsu_Onyo>).[^Scum-and-Villainy-3]
+**Shukut** was an astronomical object[^Scum-and-Villainy-3] located in the [Mandalore system](<https://starwars.fandom.com/wiki/Mandalore_system>)[^Fry-2] within the [Outer Rim's](<https://starwars.fandom.com/wiki/Outer_Rim_Territories>) [Mandalore sector](<https://starwars.fandom.com/wiki/Mandalore_sector>). It was situated in grid square O-7 of the [Standard Galactic Grid](<https://starwars.fandom.com/wiki/Standard_Galactic_Grid>)[^Appendix-1] and was the [homeworld](<https://starwars.fandom.com/wiki/Homeworld>) of the [[Human|human]] [Mandalorian](<https://starwars.fandom.com/wiki/Mandalorian>) [bounty hunter](<https://starwars.fandom.com/wiki/Bounty_hunter>) [Ketsu Onyo](<https://starwars.fandom.com/wiki/Ketsu_Onyo>).[^Scum-and-Villainy-3]
 
 ## Behind the scenes
 

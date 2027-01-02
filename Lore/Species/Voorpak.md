@@ -1,8 +1,8 @@
 ---
 title: "Voorpak"
 source: "https://starwars.fandom.com/wiki/Voorpak"
-revision: 15822129
-archived: 2026-12-03
+revision: 15914387
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -47,13 +47,13 @@ tags:
 > ―[SF-R3](<https://starwars.fandom.com/wiki/SF-R3>)
 >
 
-**Voorpaks** were a [non-sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] that inhabited [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>).[^WotG-1] They came from Naboo and were often kept as pets.[^Voorpak-2] They were small enough to be lifted by a [[Humanoid|humanoid]], had six [[Limb|legs]], and excreted [purple](<https://starwars.fandom.com/wiki/Color>) urine.[^Secrets-and-Holograms-3]
+**Voorpaks** were a [non-sentient](<https://starwars.fandom.com/wiki/Sentience>) [[Species|species]] that inhabited [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>).[^WotG-1] They came from Naboo and were often kept as pets.[^Voorpak-2] They were small enough to be lifted by a [[Humanoid|humanoid]], had six [[Limb|legs]], and excreted [purple](<https://starwars.fandom.com/wiki/Color>) [urine](<https://starwars.fandom.com/wiki/Urine>).[^Secrets-and-Holograms-3]
 
 [Torra Doza](<https://starwars.fandom.com/wiki/Torra_Doza>), a [[Human|human]] resident of the *[[Colossus]]* platform on the [planet](<https://starwars.fandom.com/wiki/Planet>) [[Castilon]], owned a voorpak named [Buggles](<https://starwars.fandom.com/wiki/Buggles>).[^WotG-1] [Qi'ra](<https://starwars.fandom.com/wiki/Qi'ra>), a human [woman](<https://starwars.fandom.com/wiki/Gender>) associated with the crime syndicate [Crimson Dawn](<https://starwars.fandom.com/wiki/Crimson_Dawn>), sometimes wore a shirt lined with voorpak [[Hair|fur]].[^Complete-Visual-New-5]
 
 ## Biology and appearance
 
-Voorpaks had soft, [white](<https://starwars.fandom.com/wiki/Color>) [[Hair|fur]] and a light weight. They also had a pleasant smell and sharp [[Tooth|teeth]].[^Ultimate-Star-Wars-4] They were small enough to be easily held by a [[Humanoid|humanoid]]. They had six [[Limb|legs]], and also excreted purple urine.[^Secrets-and-Holograms-3]
+Voorpaks had soft, [white](<https://starwars.fandom.com/wiki/Color>) [[Hair|fur]] and a light weight. They also had a pleasant smell and sharp [[Tooth|teeth]].[^Ultimate-Star-Wars-4] They were small enough to be easily held by a [[Humanoid|humanoid]]. They had six [[Limb|legs]], and also excreted purple [urine](<https://starwars.fandom.com/wiki/Urine>).[^Secrets-and-Holograms-3]
 
 ## Behavior
 
@@ -145,4 +145,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Voorpak)
 
 - Related categories:
-- Voorpaks
+- [Voorpaks](<https://starwars.fandom.com/wiki/Category:Voorpaks>)

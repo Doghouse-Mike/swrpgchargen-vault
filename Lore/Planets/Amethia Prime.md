@@ -1,8 +1,8 @@
 ---
 title: "Amethia Prime"
 source: "https://starwars.fandom.com/wiki/Amethia_Prime"
-revision: 15150652
-archived: 2026-12-02
+revision: 15914636
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square L-14"
@@ -39,6 +39,10 @@ tags:
 
 **Amethia Prime** was a [planet](<https://starwars.fandom.com/wiki/Planet>) located in [the galaxy](<https://starwars.fandom.com/wiki/The_galaxy>)'s [Inner Rim](<https://starwars.fandom.com/wiki/Inner_Rim_Territories>). It had at least one large [ocean](<https://starwars.fandom.com/wiki/Ocean>) which was spotted with [volcanoes](<https://starwars.fandom.com/wiki/Volcano>). During the [Age of the Empire](<https://starwars.fandom.com/wiki/Imperial_Era>), [crime lord](<https://starwars.fandom.com/wiki/Crime_lord>) [Big String](<https://starwars.fandom.com/wiki/Big_String>) based his operations on an island [fortress](<https://starwars.fandom.com/wiki/Big_String's_fortress>) there.[^L2-1]
 
+## Behind the scenes
+
+Amethia Prime appeared in the [second issue](<https://starwars.fandom.com/wiki/Lando_2>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^L2-1] on [August 12](<https://starwars.fandom.com/wiki/August_12>), 2015.[^Marvel-3]
+
 ## Appearances
 
 - [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>) (First appearance)
@@ -47,6 +51,7 @@ tags:
 
 [^L2-1]: [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>)
 [^Appendix-2]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [Amethia Prime system](<https://starwars.fandom.com/wiki/Amethia_Prime_system>)
+[^Marvel-3]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

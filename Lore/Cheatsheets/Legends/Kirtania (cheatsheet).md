@@ -71,7 +71,7 @@ tags:
 > **Climate:** Temperate  
 > **Terrain:** Arctic, Desert, Jungle, Mountains, Plains  
 > **Fauna:** [Croaker](<https://starwars.fandom.com/wiki/Croaker>), [Jungle slinker](<https://starwars.fandom.com/wiki/Jungle_slinker>), [Predator lizard](<https://starwars.fandom.com/wiki/Predator_lizard>), [River serpent](<https://starwars.fandom.com/wiki/River_serpent>), [Screecher](<https://starwars.fandom.com/wiki/Screecher>), [Web weaver](<https://starwars.fandom.com/wiki/Web_weaver>)  
-> **Flora:** Liana  
+> **Flora:** [Liana (vine)](<https://starwars.fandom.com/wiki/Liana_(vine)>)  
 
 > [!info] People & power
 > **Population:** 1,500 Araquia; 2 million Humans; 10,000 non-native races  
